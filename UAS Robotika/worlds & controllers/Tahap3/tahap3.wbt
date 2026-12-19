@@ -1,0 +1,2269 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.5672507536085364 0.5616065357428554 0.6023493019348959 2.066126349829926
+  position -0.011653356339220156 -0.13089641953501746 2.7238489510643724
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 2.2 1.2
+  floorAppearance NULL
+}
+E-puck {
+  translation -0.923702 0.00195993 0.000221208
+  rotation 0.000544601035185715 0.47519070487706505 -0.879882661158947 0.0026090717705765484
+  controller "Tahap3"
+  groundSensorsSlot [
+    DistanceSensor {
+      translation 0 0.02 0.005
+      rotation 0 1 0 1.5708
+      name "sen_ki2"
+      lookupTable [
+        0 1000 0.002
+        0.016 300 0.004
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0 0.01 0.005
+      rotation 0 1 0 1.5708
+      name "sen_ki"
+      lookupTable [
+        0 1000 0.002
+        0.016 300 0.004
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0 0 0.005
+      rotation 0 1 0 1.5708
+      name "sen_tengah"
+      lookupTable [
+        0 1000 0.002
+        0.016 300 0.004
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0 -0.01 0.005
+      rotation 0 1 0 1.5708
+      name "sen_ka"
+      lookupTable [
+        0 1000 0.002
+        0.016 300 0.004
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0 -0.02 0.005
+      rotation 0 1 0 1.5708
+      name "sen_ka2"
+      lookupTable [
+        0 1000 0.002
+        0.016 300 0.004
+      ]
+      type "infra-red"
+    }
+  ]
+}
+TexturedBackgroundLight {
+}
+Solid {
+  translation -0.69 0 0.0005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.4 0.02 0.001
+      }
+    }
+  ]
+  name "line1"
+}
+Solid {
+  translation -0.76 0 0.0005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.4 0.02 0.001
+      }
+    }
+  ]
+  name "line1(112)"
+}
+Solid {
+  translation -0.62 -0.08 0.0005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.4 0.02 0.001
+      }
+    }
+  ]
+  name "line1(23)"
+}
+Solid {
+  translation 0.42 5.19723e-15 0.0005
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(2)"
+}
+Solid {
+  translation 0.18 -0.24 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(4)"
+}
+Solid {
+  translation 0.26 -0.39 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(28)"
+}
+Solid {
+  translation -0.14 -0.39 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(29)"
+}
+Solid {
+  translation -0.57 -0.39 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(21)"
+}
+Solid {
+  translation -0.32 -0.24 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(5)"
+}
+Solid {
+  translation -0.78 -0.24 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(6)"
+}
+Solid {
+  translation -1.02 -5.19723e-15 0.0005
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(7)"
+}
+Solid {
+  translation -1.02 0.21 0.0005
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(8)"
+}
+Solid {
+  translation -0.78 0.45 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(9)"
+}
+Solid {
+  translation 0.29 0.45 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(15)"
+}
+Solid {
+  translation 0.753564 0.3267 0.0005
+  rotation 0 0 -1 -2.6179953071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(17)"
+}
+Solid {
+  translation 0.858725 -0.0111435 0.0005
+  rotation 0 0 -1 -1.047195307179586
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(18)"
+}
+Solid {
+  translation -0.55 0.31 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(13)"
+}
+Solid {
+  translation -0.53 0.31 0.0005
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(10)"
+}
+Solid {
+  translation 0.11 -0.31 0.0005
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(67)"
+}
+Solid {
+  translation 0.11 -0.35 0.0005
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(68)"
+}
+Solid {
+  translation 0.26 -0.49 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(69)"
+}
+Solid {
+  translation 0.26 -0.49 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(73)"
+}
+Solid {
+  translation -0.81 -0.23 0.0005
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(22)"
+}
+Solid {
+  translation -0.67 0.17 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(11)"
+}
+Solid {
+  translation -0.43 -0.13 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(51)"
+}
+Solid {
+  translation -0.73 -0.13 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(53)"
+}
+Solid {
+  translation -0.73 -0.32 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(55)"
+}
+Solid {
+  translation -0.44 -0.32 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(56)"
+}
+Solid {
+  translation -0.15 -0.32 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(57)"
+}
+Solid {
+  translation 0.09 -0.32 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(39)"
+}
+Solid {
+  translation 0.2 -0.32 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.3 0.02 0.001
+      }
+    }
+  ]
+  name "line1(40)"
+}
+Solid {
+  translation -0.89 -0.2 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(12)"
+}
+Solid {
+  translation -0.81 0.24 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(48)"
+}
+Solid {
+  translation -0.0200021 -0.140006 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(108)"
+}
+Solid {
+  translation -0.89 -0.25 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(54)"
+}
+Solid {
+  translation 0.0273205 0.13 0.0005
+  rotation 0 0 1 2.09439
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.02 0.001
+      }
+    }
+  ]
+  name "line1(36)"
+}
+Solid {
+  translation 0.0423205 0.10402 0.0005
+  rotation 0 0 1 2.09439
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.02 0.001
+      }
+    }
+  ]
+  name "line1(49)"
+}
+Solid {
+  translation 0.34 -0.1 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(41)"
+}
+Solid {
+  translation 0.34 -0.25 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(38)"
+}
+Solid {
+  translation 0.34 0.04 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(42)"
+}
+Solid {
+  translation -0.95 0.15 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(70)"
+}
+Solid {
+  translation -0.89 0.09 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(115)"
+}
+Solid {
+  translation -0.83 0.09 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(118)"
+}
+Solid {
+  translation -0.57 0.09 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(128)"
+}
+Solid {
+  translation -0.72 0.09 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(121)"
+}
+Solid {
+  translation -0.644142 0.104142 0.0005
+  rotation 0 0 -1 -0.785395307179586
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(125)"
+}
+Solid {
+  translation -0.637071 0.0829288 0.0005
+  rotation 0 0 1 2.35619
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(126)"
+}
+Solid {
+  translation -0.67 0.09 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(123)"
+}
+Solid {
+  translation -0.77 0.09 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(119)"
+}
+Solid {
+  translation -0.92 0.18 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(71)"
+}
+Solid {
+  translation -0.92 0.12 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(72)"
+}
+Solid {
+  translation -0.92 0.07 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(116)"
+}
+Solid {
+  translation -0.83 0.13 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(117)"
+}
+Solid {
+  translation -0.57 0.13 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(127)"
+}
+Solid {
+  translation -0.65 0.13 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(124)"
+}
+Solid {
+  translation -0.75 0.13 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(120)"
+}
+Solid {
+  translation -0.75 0.09 0.0005
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.065 0.02 0.001
+      }
+    }
+  ]
+  name "line1(122)"
+}
+Solid {
+  translation 0.11 -0.09 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(66)"
+}
+Solid {
+  translation 0.34 0.09 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(43)"
+}
+Solid {
+  translation 0.2 0.09 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(45)"
+}
+Solid {
+  translation 0.2 -0.03 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(46)"
+}
+Solid {
+  translation 0.2 -0.1 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(47)"
+}
+Solid {
+  translation 0.28 -0.1 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(60)"
+}
+Solid {
+  translation 0.59 -0.49 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(74)"
+}
+Solid {
+  translation 0.59 -0.38 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(75)"
+}
+Solid {
+  translation 0.85 -0.37 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(78)"
+}
+Solid {
+  translation 0.28 0.02 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(61)"
+}
+Solid {
+  translation 0.11 0.03 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.12 0.02 0.001
+      }
+    }
+  ]
+  name "line1(65)"
+}
+Solid {
+  translation -0.24 0.45 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(44)"
+}
+Solid {
+  translation -0.11 0.45 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(113)"
+}
+Solid {
+  translation -1.4083e-13 0.45 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(114)"
+}
+Solid {
+  translation 0.27 0.17 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(111)"
+}
+Solid {
+  translation 0.23 0.45 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(16)"
+}
+Solid {
+  translation 0.66 -0.3 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(76)"
+}
+Solid {
+  translation 0.78 -0.3 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(77)"
+}
+Solid {
+  translation 0.78 -0.44 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(79)"
+}
+Solid {
+  translation 0.67 -0.44 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(80)"
+}
+Solid {
+  translation 0.65 -0.33 0.0005
+  rotation 0 0 1 1.57079
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(81)"
+}
+Solid {
+  translation 0.62 -0.34 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(82)"
+}
+Solid {
+  translation 0.68 -0.35 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(84)"
+}
+Solid {
+  translation 0.71 -0.35 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(87)"
+}
+Solid {
+  translation 0.82 -0.35 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(94)"
+}
+Solid {
+  translation 0.75 -0.34 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(97)"
+}
+Solid {
+  translation 0.77 -0.34 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(98)"
+}
+Solid {
+  translation 0.77 -0.33 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(99)"
+}
+Solid {
+  translation 0.77 -0.32 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(100)"
+}
+Solid {
+  translation 0.75 -0.32 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(101)"
+}
+Solid {
+  translation 0.82 -0.37 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(95)"
+}
+Solid {
+  translation 0.82 -0.38 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(96)"
+}
+Solid {
+  translation 0.71 -0.38 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(88)"
+}
+Solid {
+  translation 0.68 -0.38 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(89)"
+}
+Solid {
+  translation 0.7 -0.38 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(90)"
+}
+Solid {
+  translation 0.7 -0.37 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(91)"
+}
+Solid {
+  translation 0.67 -0.37 0.0005
+  rotation 0 0 1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(85)"
+}
+Solid {
+  translation 0.65 -0.41 0.0005
+  rotation 0 0 1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.047 0.02 0.001
+      }
+    }
+  ]
+  name "line1(102)"
+}
+Solid {
+  translation 0.63 -0.41 0.0005
+  rotation 0 0 1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.047 0.02 0.001
+      }
+    }
+  ]
+  name "line1(103)"
+}
+Solid {
+  translation 0.61 -0.41 0.0005
+  rotation 0 0 1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.047 0.02 0.001
+      }
+    }
+  ]
+  name "line1(104)"
+}
+Solid {
+  translation 0.74 -0.41 0.0005
+  rotation 0 0 1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.047 0.02 0.001
+      }
+    }
+  ]
+  name "line1(105)"
+}
+Solid {
+  translation 0.76 -0.41 0.0005
+  rotation 0 0 1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.047 0.02 0.001
+      }
+    }
+  ]
+  name "line1(106)"
+}
+Solid {
+  translation 0.78 -0.41 0.0005
+  rotation 0 0 1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.047 0.02 0.001
+      }
+    }
+  ]
+  name "line1(107)"
+}
+Solid {
+  translation 0.72 -0.37 0.0005
+  rotation 0 0 1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(86)"
+}
+Solid {
+  translation 0.8 -0.37 0.0005
+  rotation 0 0 1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(92)"
+}
+Solid {
+  translation 0.8 -0.36 0.0005
+  rotation 0 0 1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(93)"
+}
+Solid {
+  translation 0.62 -0.32 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.04 0.02 0.001
+      }
+    }
+  ]
+  name "line1(83)"
+}
+Solid {
+  translation 0.23 -0.17 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.075 0.02 0.001
+      }
+    }
+  ]
+  name "line1(58)"
+}
+Solid {
+  translation 0.25 -0.17 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.075 0.02 0.001
+      }
+    }
+  ]
+  name "line1(59)"
+}
+Solid {
+  translation 0.25 0.09 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.075 0.02 0.001
+      }
+    }
+  ]
+  name "line1(62)"
+}
+Solid {
+  translation 0.18 0.0900007 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.075 0.02 0.001
+      }
+    }
+  ]
+  name "line1(63)"
+}
+Solid {
+  translation 0.15 0.090001 0.0005
+  rotation 0 0 1 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.075 0.02 0.001
+      }
+    }
+  ]
+  name "line1(64)"
+}
+Solid {
+  translation -0.31 0.38 0.0005
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.15 0.02 0.001
+      }
+    }
+  ]
+  name "line1(14)"
+}
+Solid {
+  translation -0.0781652 -0.158559 0.000500004
+  rotation -6.31894e-09 -8.23493e-09 1 2.35618
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.075 0.02 0.001
+      }
+    }
+  ]
+  name "line1(109)"
+}
+Solid {
+  translation -0.0736478 -0.114314 0.000500004
+  rotation 1.02911e-08 1.3548e-09 -1 2.35621
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.075 0.02 0.001
+      }
+    }
+  ]
+  name "line1(110)"
+}
+Solid {
+  translation 0.18 0.24 0.0005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(3)"
+}
+Solid {
+  translation 0.65464 -0.17072 0.0005
+  rotation 0 0 1 -0.523595307179586
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.02 0.001
+      }
+    }
+  ]
+  name "line1(19)"
+}
+Solid {
+  translation 0.604377 -0.0377776 0.0005
+  rotation 0 0 1 1.0472
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.02 0.001
+      }
+    }
+  ]
+  name "line1(20)"
+}
+Solid {
+  translation 0.504377 -0.29366 0.0005
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.02 0.001
+      }
+    }
+  ]
+  name "line1(27)"
+}
+Solid {
+  translation 0.504377 -0.10366 0.0005
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.02 0.001
+      }
+    }
+  ]
+  name "line1(32)"
+}
+Solid {
+  translation 0.504377 0.09634 0.0005
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.02 0.001
+      }
+    }
+  ]
+  name "line1(33)"
+}
+Solid {
+  translation 0.504377 0.12634 0.0005
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.02 0.001
+      }
+    }
+  ]
+  name "line1(35)"
+}
+Solid {
+  translation 0.504377 0.17634 0.0005
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.02 0.001
+      }
+    }
+  ]
+  name "line1(52)"
+}
+Solid {
+  translation 0.704377 0.135427 0.0005
+  rotation 0 0 1 1.0472
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.02 0.001
+      }
+    }
+  ]
+  name "line1(25)"
+}
+Solid {
+  translation 0.659377 0.0574855 0.0005
+  rotation 0 0 1 1.0472
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.02 0.001
+      }
+    }
+  ]
+  name "line1(26)"
+}
+Solid {
+  translation 0.715094 0.239542 0.0005
+  rotation 0 0 1 -0.523595307179586
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.02 0.001
+      }
+    }
+  ]
+  name "line1(30)"
+}
+Solid {
+  translation 0.623754 0.267222 0.0005
+  rotation 0 0 1 3.46682e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.02 0.001
+      }
+    }
+  ]
+  name "line1(31)"
+}
+Solid {
+  translation 0.553754 0.267222 0.0005
+  rotation 0 0 1 3.46682e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.02 0.001
+      }
+    }
+  ]
+  name "line1(34)"
+}
+Solid {
+  translation -0.285097 0.1183 0.0005
+  rotation 0 0 1 -2.6179953071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(1)"
+}
+Solid {
+  translation -0.209117 0.0466976 0.0005
+  rotation 0 0 1 -2.6179953071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.02 0.001
+      }
+    }
+  ]
+  name "line1(24)"
+}
+Solid {
+  translation -0.105817 -0.0322259 0.0005
+  rotation 0 0 1 -2.6179953071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.41 0.02 0.001
+      }
+    }
+  ]
+  name "line1(37)"
+}
+Solid {
+  translation -0.0798361 -0.0172259 0.0005
+  rotation 0 0 1 -2.6179953071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.35 0.02 0.001
+      }
+    }
+  ]
+  name "line1(50)"
+}
